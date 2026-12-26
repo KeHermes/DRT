@@ -18,6 +18,13 @@ at/
 versions/*/logs/
 versions/*/run/
 
-
-# Local authentication regression tests
-/src/test/java/dev/vy/drt/client/sync/auth/ResourceAuthTest.java
+# Local tests, fixtures and benchmarks
+**/src/test/
+**/src/testFixtures/
+**/src/integrationTest/
+**/src/jmh/
+**/src/benchmark/
+**/src/benchmarks/
+/tests/
+/fixtures/
+/benchmarks/
